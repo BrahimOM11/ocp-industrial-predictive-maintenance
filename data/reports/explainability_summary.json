@@ -1,0 +1,103 @@
+{
+  "generated_at": "2026-12-29T15:29:08.027922+00:00",
+  "method": "local_feature_impact",
+  "selected_model": "random_forest_balanced",
+  "top_global_features": [
+    {
+      "feature": "vibration_mms_roll_slope_24h",
+      "importance": 0.14869
+    },
+    {
+      "feature": "vibration_mms",
+      "importance": 0.08621
+    },
+    {
+      "feature": "temperature_c_roll_slope_24h",
+      "importance": 0.07758
+    },
+    {
+      "feature": "vibration_mms_roll_std_24h",
+      "importance": 0.06487
+    },
+    {
+      "feature": "vibration_mms_roll_mean_6h",
+      "importance": 0.06068
+    },
+    {
+      "feature": "vibration_mms_roll_slope_6h",
+      "importance": 0.05938
+    },
+    {
+      "feature": "vibration_mms_lag_1h",
+      "importance": 0.05726
+    },
+    {
+      "feature": "vibration_mms_roll_max_6h",
+      "importance": 0.04742
+    },
+    {
+      "feature": "vibration_mms_roll_std_6h",
+      "importance": 0.04734
+    },
+    {
+      "feature": "vibration_mms_roll_mean_24h",
+      "importance": 0.03443
+    },
+    {
+      "feature": "vibration_mms_roll_max_24h",
+      "importance": 0.02651
+    },
+    {
+      "feature": "temperature_c_roll_mean_24h",
+      "importance": 0.02628
+    },
+    {
+      "feature": "vibration_mms_lag_6h",
+      "importance": 0.02127
+    },
+    {
+      "feature": "temperature_c_roll_max_24h",
+      "importance": 0.01833
+    },
+    {
+      "feature": "temperature_c_roll_std_24h",
+      "importance": 0.0175
+    }
+  ],
+  "sample_high_risk_alert": {
+    "timestamp": "2026-09-18 09:00:00+00:00",
+    "equipment_id": "CRUSHER-01",
+    "site": "Benguerir",
+    "failure_probability_pct": 100.0,
+    "energy_anomaly_flag": true,
+    "method": "local_feature_impact",
+    "top_risk_factors": [
+      {
+        "feature": "vibration_mms_roll_slope_24h",
+        "label_fr": "Niveau de vibration RMS (mm/s) (tendance d'évolution 24h)",
+        "value": 0.219,
+        "reference_median": 0.002,
+        "impact_score": 0.74345,
+        "direction": "hausse"
+      },
+      {
+        "feature": "temperature_c_roll_slope_24h",
+        "label_fr": "Température palier/moteur (°C) (tendance d'évolution 24h)",
+        "value": 0.827,
+        "reference_median": 0.005,
+        "impact_score": 0.38792,
+        "direction": "hausse"
+      },
+      {
+        "feature": "pressure_bar",
+        "label_fr": "Pression de ligne (bar)",
+        "value": 7.77,
+        "reference_median": 9.65,
+        "impact_score": 0.0381,
+        "direction": "baisse"
+      }
+    ],
+    "explanation_text": "Équipement CRUSHER-01 évalué à 100.0% de risque de panne sous 24h (niveau Critique). Principaux facteurs identifiés : Niveau de vibration RMS (mm/s) (tendance d'évolution 24h) (hausse : 0.219 vs réf. 0.002), Température palier/moteur (°C) (tendance d'évolution 24h) (hausse : 0.827 vs réf. 0.005), Pression de ligne (bar) (baisse : 7.77 vs réf. 9.65). Une dérive atypique de consommation eau/énergie a également été détectée.",
+    "recommended_action": "[OT-P1 URGENT] Planifier un arrêt contrôlé de CRUSHER-01 sous 4h. Inspecter en priorité : Niveau de vibration RMS (mm/s) (tendance d'évolution 24h) (vérification paliers, alignement, lubrification et serrage électrique). Contrôler également le circuit hydrique/électrique (dérive de consommation détectée : vérifier vannes, fuites, encrassement ou facteur de charge)."
+  }
+}

@@ -1,0 +1,99 @@
+{
+  "generated_at": "2026-12-29T15:29:14.231925+00:00",
+  "test": "Kolmogorov-Smirnov (2-sample)",
+  "p_value_threshold": 0.05,
+  "reference_rows": 8005,
+  "current_rows": 1995,
+  "monitored_features_count": 9,
+  "drifted_features_count": 2,
+  "drifted_features": [
+    "temperature_c",
+    "vibration_mms"
+  ],
+  "status": "SURVEILLANCE",
+  "recommendation": "Dérive modérée sur 2/9 variable(s) (temperature_c, vibration_mms). Renforcer la surveillance hebdomadaire et vérifier l'effet saisonnier ou changement de charge.",
+  "details": [
+    {
+      "feature": "temperature_c",
+      "ks_statistic": 0.0394,
+      "p_value": 0.013501,
+      "drifted": true,
+      "reference_mean": 64.512,
+      "current_mean": 65.412,
+      "mean_shift_pct": 1.39
+    },
+    {
+      "feature": "vibration_mms",
+      "ks_statistic": 0.0557,
+      "p_value": 9.4e-05,
+      "drifted": true,
+      "reference_mean": 4.251,
+      "current_mean": 4.45,
+      "mean_shift_pct": 4.69
+    },
+    {
+      "feature": "pressure_bar",
+      "ks_statistic": 0.0275,
+      "p_value": 0.175123,
+      "drifted": false,
+      "reference_mean": 9.004,
+      "current_mean": 8.921,
+      "mean_shift_pct": -0.92
+    },
+    {
+      "feature": "motor_current_a",
+      "ks_statistic": 0.0176,
+      "p_value": 0.698915,
+      "drifted": false,
+      "reference_mean": 212.144,
+      "current_mean": 212.422,
+      "mean_shift_pct": 0.13
+    },
+    {
+      "feature": "water_flow_m3h",
+      "ks_statistic": 0.0202,
+      "p_value": 0.52768,
+      "drifted": false,
+      "reference_mean": 305.759,
+      "current_mean": 308.127,
+      "mean_shift_pct": 0.77
+    },
+    {
+      "feature": "power_kw",
+      "ks_statistic": 0.0135,
+      "p_value": 0.930152,
+      "drifted": false,
+      "reference_mean": 403.429,
+      "current_mean": 406.026,
+      "mean_shift_pct": 0.64
+    },
+    {
+      "feature": "energy_per_water_m3",
+      "ks_statistic": 0.0198,
+      "p_value": 0.553593,
+      "drifted": false,
+      "reference_mean": 2.015,
+      "current_mean": 2.027,
+      "mean_shift_pct": 0.58
+    },
+    {
+      "feature": "thermal_delta",
+      "ks_statistic": 0.0229,
+      "p_value": 0.367468,
+      "drifted": false,
+      "reference_mean": 36.509,
+      "current_mean": 36.216,
+      "mean_shift_pct": -0.8
+    },
+    {
+      "feature": "power_per_current",
+      "ks_statistic": 0.0186,
+      "p_value": 0.627356,
+      "drifted": false,
+      "reference_mean": 1.87,
+      "current_mean": 1.88,
+      "mean_shift_pct": 0.51
+    }
+  ],
+  "cutoff_timestamp": "2026-09-05T16:00:00+00:00"
+}

@@ -1,0 +1,52 @@
+{
+  "generated_at": "2026-12-29T15:26:43.738428+00:00",
+  "status": "PASSED",
+  "row_count": 10000,
+  "column_count": 13,
+  "checks": {
+    "row_count": 10000,
+    "missing_columns": [],
+    "invalid_timestamps": 0,
+    "duplicate_key_rows": 0,
+    "missing_rates": {
+      "timestamp": 0.0,
+      "equipment_id": 0.0,
+      "equipment_type": 0.0,
+      "site": 0.0,
+      "operating_hours": 0.0,
+      "temperature_c": 0.008,
+      "vibration_mms": 0.008,
+      "pressure_bar": 0.008,
+      "motor_current_a": 0.008,
+      "water_flow_m3h": 0.008,
+      "power_kw": 0.008,
+      "ambient_temp_c": 0.0,
+      "failure_within_24h": 0.0
+    },
+    "columns_above_missing_threshold": {},
+    "physical_bound_violations": {},
+    "target_distribution": {
+      "0": 9304,
+      "1": 696
+    },
+    "equipments_count": 5,
+    "sites": [
+      "Benguerir",
+      "Jorf Lasfar",
+      "Khouribga"
+    ],
+    "time_range": {
+      "start": "2026-07-01T00:00:00+00:00",
+      "end": "2026-09-22T07:00:00+00:00"
+    }
+  },
+  "warnings": [
+    "Colonne 'temperature_c' contient 0.80% de valeurs manquantes (imputation ETL requise).",
+    "Colonne 'vibration_mms' contient 0.80% de valeurs manquantes (imputation ETL requise).",
+    "Colonne 'pressure_bar' contient 0.80% de valeurs manquantes (imputation ETL requise).",
+    "Colonne 'motor_current_a' contient 0.80% de valeurs manquantes (imputation ETL requise).",
+    "Colonne 'water_flow_m3h' contient 0.80% de valeurs manquantes (imputation ETL requise).",
+    "Colonne 'power_kw' contient 0.80% de valeurs manquantes (imputation ETL requise)."
+  ],
+  "errors": []
+}
